@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 18 - Responsible AI Policy Generator</title>
+
+<link rel="stylesheet" href="task18.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1><i class="fa-solid fa-robot"></i> Responsible AI Policy Generator</h1>
+
+<label>Organization Name</label>
+<input type="text" id="orgName" placeholder="Enter organization name">
+
+<label>Organization Type</label>
+<select id="orgType">
+    <option>School</option>
+    <option>College</option>
+    <option>Company</option>
+    <option>Government</option>
+    <option>Non-Profit</option>
+</select>
+
+<label>Policy Scope</label>
+<select id="scope">
+    <option>Students</option>
+    <option>Employees</option>
+    <option>Both Students & Employees</option>
+</select>
+
+<label>Main Concern</label>
+<select id="concern">
+    <option>Privacy Protection</option>
+    <option>Data Security</option>
+    <option>Fairness & Bias</option>
+    <option>Transparency</option>
+    <option>All of the Above</option>
+</select>
+
+<button onclick="generatePolicy()">Generate Policy</button>
+
+<div id="output"></div>
+
+<a href="index.html" class="back">
+<i class="fa-solid fa-arrow-left"></i>
+Back to Dashboard
+</a>
+
+</div>
+
+<script src="task18.js"></script>
+
+</body>
+</html>

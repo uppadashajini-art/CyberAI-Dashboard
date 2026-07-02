@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 15 - Digital Footprint Mapping Generator</title>
+
+<link rel="stylesheet" href="task15.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1><i class="fa-solid fa-user-shield"></i> Digital Footprint Mapping Generator</h1>
+
+<div class="form">
+
+<label>Your Name</label>
+<input type="text" id="name" placeholder="Enter your name">
+
+<label>Select Platform</label>
+
+<select id="platform">
+<option>Instagram</option>
+<option>Facebook</option>
+<option>WhatsApp</option>
+<option>LinkedIn</option>
+<option>Twitter (X)</option>
+<option>Email</option>
+<option>YouTube</option>
+<option>Other</option>
+</select>
+
+<label>Data Shared</label>
+
+<div class="checklist">
+
+<label><input type="checkbox" value="Phone Number"> Phone Number</label>
+
+<label><input type="checkbox" value="Email"> Email</label>
+
+<label><input type="checkbox" value="Location"> Location</label>
+
+<label><input type="checkbox" value="Photos"> Photos</label>
+
+<label><input type="checkbox" value="Contacts"> Contacts</label>
+
+<label><input type="checkbox" value="Date of Birth"> Date of Birth</label>
+
+<label><input type="checkbox" value="Payment Information"> Payment Information</label>
+
+</div>
+
+<button onclick="generateReport()">Generate Report</button>
+
+</div>
+
+<div id="output"></div>
+
+<a href="index.html" class="back">
+<i class="fa-solid fa-arrow-left"></i> Back to Dashboard
+</a>
+
+</div>
+
+<script src="task15.js"></script>
+
+</body>
+</html>

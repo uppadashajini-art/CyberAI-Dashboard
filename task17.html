@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 17 - AI Bias Evaluation Generator</title>
+
+<link rel="stylesheet" href="task17.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1><i class="fa-solid fa-scale-balanced"></i> AI Bias Evaluation Generator</h1>
+
+<label>Paste AI Generated Content</label>
+
+<textarea id="content"
+placeholder="Paste AI generated response here..."></textarea>
+
+<label>Select Bias Types to Check</label>
+
+<div class="checklist">
+
+<label><input type="checkbox" value="Gender Bias"> Gender Bias</label>
+
+<label><input type="checkbox" value="Age Bias"> Age Bias</label>
+
+<label><input type="checkbox" value="Religion Bias"> Religion Bias</label>
+
+<label><input type="checkbox" value="Cultural Bias"> Cultural Bias</label>
+
+<label><input type="checkbox" value="Language Bias"> Language Bias</label>
+
+<label><input type="checkbox" value="Disability Bias"> Disability Bias</label>
+
+</div>
+
+<button onclick="evaluateBias()">Evaluate</button>
+
+<div id="output"></div>
+
+<a href="index.html" class="back">
+<i class="fa-solid fa-arrow-left"></i>
+Back to Dashboard
+</a>
+
+</div>
+
+<script src="task17.js"></script>
+
+</body>
+</html>

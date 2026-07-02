@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 16 - Phishing Awareness Generator</title>
+
+<link rel="stylesheet" href="task16.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1><i class="fa-solid fa-fish"></i> Phishing Awareness Generator</h1>
+
+<label>Select Format</label>
+
+<select id="format">
+    <option value="poster">Poster</option>
+    <option value="video">Video Script</option>
+</select>
+
+<label>Select Phishing Scenario</label>
+
+<select id="scenario">
+    <option>Fake Bank Email</option>
+    <option>Lottery Scam</option>
+    <option>Fake Job Offer</option>
+    <option>OTP Scam</option>
+    <option>Shopping Offer Scam</option>
+</select>
+
+<label>Target Audience</label>
+
+<select id="audience">
+    <option>Students</option>
+    <option>Employees</option>
+    <option>General Public</option>
+</select>
+
+<button onclick="generateContent()">Generate</button>
+
+<div id="output"></div>
+
+<a href="index.html" class="back">
+<i class="fa-solid fa-arrow-left"></i> Back to Dashboard
+</a>
+
+</div>
+
+<script src="task16.js"></script>
+
+</body>
+</html>
